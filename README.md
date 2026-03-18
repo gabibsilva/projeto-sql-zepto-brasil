@@ -42,19 +42,19 @@ Ticket Médio: Cálculo da média de preços de venda por departamento.
 
 # Resultados e Visualizações
 
-Faturamento Estimado por Categoria
+### 1. Faturamento Estimado por Categoria
 
 <img width="1037" height="853" alt="image" src="https://github.com/user-attachments/assets/c9bd18d3-ee9f-461b-bec9-25dd4c4cdc40" />
 
-Gestão de Ruptura (Produtos Fora de Stock)
+### 2. Gestão de Ruptura (Produtos Fora de Stock)
 
 <img width="1031" height="597" alt="image" src="https://github.com/user-attachments/assets/bb32ca24-c324-41d5-93e7-b846aec71211" />
 
-Analise de Descontos por categoria 
+### 3. Análise de Descontos por Categoria
 
 <img width="1043" height="666" alt="image" src="https://github.com/user-attachments/assets/56bd2d28-6a5f-47cd-ad78-df7f79adaac7" />
 
-Top 10 Produtos com maior estoque disponivel
+### 4. Top 10 Produtos com Maior Estoque Disponível
 
 <img width="782" height="560" alt="image" src="https://github.com/user-attachments/assets/201156da-462d-4f17-a418-a972de0b5c7d" />
 
